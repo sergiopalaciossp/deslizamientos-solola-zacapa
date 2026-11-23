@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Si usas este repositorio, por favor cítalo con estos datos."
+title: "GeoSense: mapeo de deslizamientos en Sololá y Zacapa con series Landsat 8/9 y topografía"
+type: software
+authors:
+  - name: "Equipo GeoSense, Universidad del Valle de Guatemala"
+repository-code: "https://github.com/Sergio2303/GeoSense"
+url: "https://github.com/Sergio2303/GeoSense"
+license: MIT
+date-released: "2026-11-22"
+keywords:
+  - deslizamientos
+  - Landsat
+  - LSTM-FCN
+  - random forest
+  - Guatemala
+  - SIG
+references:
+  - type: article
+    authors:
+      - family-names: Wen
+        given-names: Tsung-Han
+      - family-names: Teo
+        given-names: Tee-Ann
+    title: "An object-based spectral and elevation feature fusion framework for landslide mapping using time-series Landsat-8 imagery"
+    journal: "Geomatics, Natural Hazards and Risk"
+    volume: 16
+    issue: "1"
+    year: 2025
+    doi: "10.1080/19475705.2025.2471014"

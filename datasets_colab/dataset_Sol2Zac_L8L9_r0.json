@@ -1,0 +1,17 @@
+{
+  "channels": 8,
+  "T": 209,
+  "n_pcs": 4,
+  "explained_variance": 0.95198556392367,
+  "layout": "tiled_single_channel",
+  "mask_channel": true,
+  "fill": "ffill_bfill",
+  "train": [
+    218,
+    109
+  ],
+  "test": [
+    19084,
+    100
+  ]
+}

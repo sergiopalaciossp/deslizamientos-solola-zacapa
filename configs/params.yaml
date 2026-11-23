@@ -1,0 +1,97 @@
+# Parámetros del artículo (Wen & Teo 2025) y su adaptación a Guatemala.
+# Estado: done = hecho y verificado · done* = hecho, con desvío documentado
+#         todo = pendiente · open = decisión abierta (ver docs/03_decisiones.md)
+
+study:
+  train_val_site: Zacapa      # análogo al Sitio I (264,214 ha); Zacapa ~269,000 ha (aprox.)
+  test_site: Sololá           # análogo al Sitio II (104,191 ha); Sololá ~106,000 ha (aprox.)
+  period: {start: 2022-01-01, end: 2025-12-31}
+  status: open                # la asignación entrenar/probar debe confirmarse con las áreas reales
+
+dem:
+  resolution_m: 15            # artículo: LiDAR 5 m (restringido). Aquí 15 m (proporcionado por Danilo)
+  status: done*
+
+slope_units:                  # Fig. 2 del artículo
+  flow_direction: D8
+  stream_threshold_cells: 1000   # artículo: 1000 celdas con DEM de 5 m (=2.5 ha). Con 15 m = 22.5 ha
+  equivalent_area_threshold_cells_at_15m: 111   # mismo área aportante (2.5 ha) -> prueba de sensibilidad
+  min_unit_area_ha: 1
+  merge_rule: shared_longest_boundary
+  result: {Solola: 7431, Zacapa: 19084}
+  status: done*
+
+topographic_features:         # 8 variables del artículo (sec. 2.1.2.2)
+  - {name: pendiente_grados,        status: done}
+  - {name: aspecto_grados,          status: done, note: "usar media circular en zonal stats"}
+  - {name: radiacion_global_d001,   status: open, note: "solo 1 de enero; el artículo usa radiación de área (acumulada)"}
+  - {name: rugosidad,               status: done}
+  - {name: TPI,                     status: done, note: "ventana 3x3 = 45 m"}
+  - {name: TWI,                     status: done}
+  - {name: SPI,                     status: done}
+  - {name: sombreado,               status: done}
+
+segmentation:                 # sec. 5.1 (eCognition MRS)
+  method: multiresolution_segmentation
+  reference_image: mean_of_top_30pct_BSI_pixels   # artículo 2015-2018; aquí 2022-2025
+  slope_units_as_constraint: true
+  scale: 0.5
+  shape: 0.1
+  color: 0.9
+  compactness: 0.1
+  smoothness: 0.9
+  layer_weights: {R: 1, G: 1, B: 1, NIR: 1, BSI: 9, NDVI: 9}
+  grass_equivalent: {tool: i.segment, bounds: unidades_30m, threshold: "0.02-0.15 (calibrar)", minsize: "4-11 px"}
+  status: todo                # hoy solo existen unidades de ladera (= línea base "slope unit only"); ver docs/05_*.md
+
+weekly_series:
+  collection: [LANDSAT/LC08/C02/T1_L2, LANDSAT/LC09/C02/T1_L2]   # L8 + L9 desde la entrega 2026-11-01 (docs/06_adaptar_landsat8_9.md)
+  max_scene_cloud_pct: 30
+  qa_bands: [QA_PIXEL, QA_RADSAT]
+  scale_factor: {mult: 0.0000275, add: -0.2}
+  variables: [R, G, B, NIR, NDVI, BSI]
+  start: 2022-01-01
+  n_weeks: 209
+  min_valid_cover_pct: 80     # la entrega L8+L9 NO lo aplicó (cobertura_minima_aplicada: ninguna): se aplica en Python
+  index_range: [-1, 1]        # D23: rechazar NDVI/BSI fuera de rango físico (en la entrega L8+L9 hay NDVI de hasta 1302)
+  max_gap_weeks: 3            # = 28 días entre extremos (la ficha menciona 32 d como límite programado)
+  status: done*               # L8+L9, regla 80 %: ~60 % sin dato (L8 solo: 77-81 %) -> ver docs/06_adaptar_landsat8_9.md
+
+feature_fusion:               # sec. 2.3 / 5.2.1
+  topo_pca_explained_variance: 0.90     # artículo: 8 variables -> 6 PCs
+  n_pcs: 6
+  pca_fit_on: train_site_only           # evitar fuga de información hacia el sitio de prueba
+  pc_layout: tiled_single_channel       # lectura A (7 canales x 209). Alternativa B: 6 canales (ver docs/03_decisiones.md)
+  status: todo
+
+model:                        # sec. 5.2.2 (LSTM-FCN multivariado, Karim et al. 2019)
+  input_channels: 7
+  sequence_length: 209
+  fcn_filters: [128, 256, 128]
+  fcn_kernels: [8, 5, 3]
+  squeeze_excite: true
+  lstm: {layers: 1, hidden: 100, dropout: 0.8, dimension_shuffle: optional}
+  optimizer: Adam
+  scheduler: {name: OneCycleLR, max_lr: 0.0001}
+  loss: cross_entropy
+  regularization: [dropout, L2]
+  batch_size: 512
+  epochs: 200
+  split: {train: 0.70, test: 0.30}
+  positives: "segmentos con solape > 50 % con el inventario (artículo: 15,110)"
+  negatives: "15,000 segmentos no deslizamiento al azar (artículo)"
+  status: todo
+
+labels:
+  source: CONRED_incidentes_puntos      # 338 movimientos en masa 2022-2025 (Sololá 200, Zacapa 138); ver docs/06_inventario_conred.md
+  type: point                           # NO polígonos: positivo = objeto que contiene >= min_events puntos
+  min_events: 1
+  buffer_m: 0                           # probar 50-100 m
+  polygons_for_validation: todo         # digitalizar 50-100 eventos (calibrar segmentación, validación limpia)
+  status: partial
+
+targets_from_paper:           # para comparar al final
+  test_set_table1: {accuracy: 0.9156, precision: 0.9241, recall: 0.9089, f1: 0.9164, kappa: 0.8313}
+  site_ii_all: {iou_fused: 0.563, commission_fused: 0.341, omission_fused: 0.171}
+  site_ii_gt_1ha: {iou_fused: 0.568, commission_fused: 0.086, omission_fused: 0.058}
+  segmentation_detectable_pct: {slope_unit_only: 44.50, spectral_only: 60.39, fusion: 77.89}

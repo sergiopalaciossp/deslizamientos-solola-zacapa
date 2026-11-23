@@ -1,0 +1,19 @@
+name: landslide-fusion-gt
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - pyyaml
+  - pytest
+  - geopandas
+  - rasterio
+  - rasterstats
+  - scikit-learn
+  - gdal
+  - pip
+  - pip:
+      - earthengine-api
+      # - torch   # instalar según CPU/GPU: https://pytorch.org/get-started/locally/
+# QGIS (>= 3.34) con GRASS se instala aparte; los pasos del DEM se ejecutan allí.

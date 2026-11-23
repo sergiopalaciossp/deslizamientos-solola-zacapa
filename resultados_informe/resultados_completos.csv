@@ -1,0 +1,1335 @@
+﻿tabla,fila,descripcion,metrica,valor
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",val_f1,0.7472527472527473
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",val_f1,0.8411214953271028
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",val_f1,0.7674418604651163
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",val_f1,0.7916666666666666
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",val_f1,0.8247422680412372
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",val_f1,0.8395061728395062
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",val_f1,0.7692307692307693
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",val_f1,0.8807339449541285
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",val_f1,0.8351648351648351
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",val_f1,0.8297872340425532
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",val_f1,0.8181818181818182
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",val_f1,0.8387096774193549
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",val_kappa,0.5252181315173441
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",val_kappa,0.6460613865636403
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",val_kappa,0.5824365045200173
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",val_kappa,0.5875850340136054
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",val_kappa,0.6498194945848376
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",val_kappa,0.5855072463768116
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",val_kappa,0.5482303955586398
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",val_kappa,0.7122113782432754
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",val_kappa,0.6776057314536631
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",val_kappa,0.6584022038567493
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",val_kappa,0.6563510392609699
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",val_kappa,0.6677740863787376
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",val_auc,0.8371598639455782
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",val_auc,0.8598290598290599
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",val_auc,0.861904761904762
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",val_auc,0.83078231292517
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",val_auc,0.8514893617021276
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",val_auc,0.8252611585944919
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",val_auc,0.8351851851851851
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",val_auc,0.918867924528302
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",val_auc,0.891465677179963
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",val_auc,0.8991596638655461
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",val_auc,0.8728893058161351
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",val_auc,0.8531701890989989
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_precision,0.0135367425870219
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_precision,0.011062749365252
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_precision,0.0145690714411093
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_precision,0.011010617381046
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_precision,0.0089302679080372
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_precision,0.0110974106041923
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_precision,0.0105637485618659
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_precision,0.0052800138492166
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_precision,0.0401182432432432
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_precision,0.0353341847594721
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_precision,0.0346881569726699
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_precision,0.0317725752508361
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_precision,0.0372670807453416
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_precision,0.0382452193475815
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_precision,0.0413559322033898
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_precision,0.0364212193190815
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_recall,0.4064516129032258
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_recall,0.3935483870967742
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_recall,0.535483870967742
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_recall,0.3612903225806451
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_recall,0.3032258064516129
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_recall,0.3483870967741935
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_recall,0.6516129032258065
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_recall,0.61
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_recall,0.5900621118012422
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_recall,0.515527950310559
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_recall,0.6149068322981367
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_recall,0.5900621118012422
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_recall,0.4472049689440994
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_recall,0.6335403726708074
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_recall,0.3788819875776397
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_recall,0.4220183486238532
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_f1,0.0262008733624454
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_f1,0.0215205503616158
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_f1,0.0283663704716336
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_f1,0.021369967563442
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_f1,0.0173495754891103
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_f1,0.0215096594303923
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_f1,0.0207904487443392
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_f1,0.0104694070196515
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_f1,0.0751285092922103
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_f1,0.0661354581673306
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_f1,0.0656716417910447
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_f1,0.0602983179942875
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_f1,0.0688007644529383
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_f1,0.0721357850070721
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_f1,0.0745721271393643
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_f1,0.0670553935860058
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_kappa,0.0106478512605071
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_kappa,0.0058125512970509
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_kappa,0.0127543388711002
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_kappa,0.005696193427836
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_kappa,0.0015954903102701
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_kappa,0.0058593839463406
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_kappa,0.0048836807625877
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_kappa,8.019075220688603e-05
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_kappa,0.0360164106348003
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_kappa,0.026664234761139
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_kappa,0.0257080631721604
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_kappa,0.0200028495965736
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_kappa,0.0300020514394936
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_kappa,0.0326030430300632
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_kappa,0.0369479427017215
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_kappa,0.0411610970082856
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_auc,0.6454445218890966
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_auc,0.6054972827152056
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_auc,0.6493163757947782
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_auc,0.6230746814496958
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_auc,0.582138006370154
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_auc,0.6165671720640288
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_auc,0.616339155315534
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_auc,0.4854743468183733
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_auc,0.6761352277290319
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_auc,0.6570403342247131
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_auc,0.6935026100626244
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_auc,0.6665365195178006
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_auc,0.6716763351474195
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_auc,0.6821311097251531
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_auc,0.6231667620699377
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_auc,0.6831291395292308
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_auc_pr,0.0136881819095233
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_auc_pr,0.0103299600320359
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_auc_pr,0.013041271692597
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_auc_pr,0.0108542706560474
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_auc_pr,0.0092609175041417
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_auc_pr,0.0113562927215784
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_auc_pr,0.0115382364547745
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_auc_pr,0.004807558436891
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_auc_pr,0.0630395385663636
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_auc_pr,0.0422981334847397
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_auc_pr,0.0546776249551673
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_auc_pr,0.0481766646142919
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_auc_pr,0.0421632157756034
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_auc_pr,0.0573285664443058
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_auc_pr,0.0402917203618261
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_auc_pr,0.0359387855780771
+Tabla 2 (LSTM validación/prueba),0,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | sol2zac_paper",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | sol2zac_paper_s1",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | sol2zac_paper_s2",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),3,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | sol2zac_paper_s3",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),4,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | sol2zac_paper_s4",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),5,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | sol2zac_paper_sinmascara",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),6,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small",prueba_tasa_base,0.0081219870048207
+Tabla 2 (LSTM validación/prueba),7,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | sol2zac_small_r0",prueba_tasa_base,0.0052399916160134
+Tabla 2 (LSTM validación/prueba),8,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | False | zac2sol_paper",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),9,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 1 | False | zac2sol_paper_s1",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),10,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 2 | False | zac2sol_paper_s2",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),11,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 3 | False | zac2sol_paper_s3",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),12,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 4 | False | zac2sol_paper_s4",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),13,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | 0 | True | zac2sol_paper_sinmascara",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),14,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small",prueba_tasa_base,0.021665993809716
+Tabla 2 (LSTM validación/prueba),15,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0 | False | zac2sol_small_r0",prueba_tasa_base,0.0146682815233481
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",tp,63.0
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,tp,6.0
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",tp,61.0
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",tp,83.0
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",tp,56.0
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",tp,47.0
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",tp,54.0
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",tp,101.0
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",tp,61.0
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",tp,95.0
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,tp,1.0
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",tp,83.0
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",tp,99.0
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",tp,95.0
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",tp,72.0
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",tp,102.0
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",tp,61.0
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",tp,46.0
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",tp,40.0
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",tp,34.0
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,tp,54.0
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,tp,55.0
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,tp,64.0
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,tp,107.0
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,tp,105.0
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,tp,110.0
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,tp,104.0
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,tp,99.0
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,tp,99.0
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,tp,34.0
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,tp,33.0
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,tp,44.0
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,tp,39.0
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,tp,39.0
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,tp,42.0
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,tp,41.0
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,tp,72.0
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,tp,72.0
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,tp,35.4
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,tp,34.6
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,tp,29.0
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,tp,34.2
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,tp,34.6
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,tp,31.4
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",tn,14338.0
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,tn,18806.0
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",tn,13476.0
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",tn,13315.0
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",tn,13899.0
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",tn,13713.0
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",tn,14117.0
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",tn,9469.0
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",tn,7492.0
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",tn,4997.0
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,tn,7234.0
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",tn,5004.0
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",tn,4515.0
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",tn,4375.0
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",tn,5410.0
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",tn,4705.0
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",tn,5856.0
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",tn,6105.0
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",tn,1417.0
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",tn,4143.0
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,tn,8472.0
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,tn,8457.0
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,tn,8768.0
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,tn,8855.0
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,tn,9274.0
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,tn,8450.0
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,tn,9113.0
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,tn,10079.0
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,tn,10079.0
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,tn,6616.0
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,tn,6653.0
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,tn,4729.0
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,tn,6512.0
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,tn,6551.0
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,tn,6485.0
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,tn,6519.0
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,tn,4607.0
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,tn,4607.0
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,tn,1502.0
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,tn,1510.4
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,tn,1251.0
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,tn,4041.2
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,tn,4031.4
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,tn,3213.0
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",fp,4591.0
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,fp,123.0
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",fp,5453.0
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",fp,5614.0
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",fp,5030.0
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",fp,5216.0
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",fp,4812.0
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",fp,9460.0
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",fp,11492.0
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",fp,2273.0
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,fp,36.0
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",fp,2266.0
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",fp,2755.0
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",fp,2895.0
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",fp,1860.0
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",fp,2565.0
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",fp,1414.0
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",fp,1217.0
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",fp,765.0
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",fp,1536.0
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,fp,10512.0
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,fp,10527.0
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,fp,10216.0
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,fp,10074.0
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,fp,9655.0
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,fp,10479.0
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,fp,9816.0
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,fp,8850.0
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,fp,8850.0
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,fp,706.0
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,fp,669.0
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,fp,2593.0
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,fp,758.0
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,fp,719.0
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,fp,785.0
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,fp,751.0
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,fp,2663.0
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,fp,2663.0
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,fp,680.0
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,fp,671.6
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,fp,931.0
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,fp,1637.8
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,fp,1647.6
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,fp,2466.0
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",fn,92.0
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,fn,149.0
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",fn,94.0
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",fn,72.0
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",fn,99.0
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",fn,108.0
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",fn,101.0
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",fn,54.0
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",fn,39.0
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",fn,66.0
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,fn,160.0
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",fn,78.0
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",fn,62.0
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",fn,66.0
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",fn,89.0
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",fn,59.0
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",fn,100.0
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",fn,63.0
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",fn,8.0
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",fn,13.0
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,fn,46.0
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,fn,45.0
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,fn,36.0
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,fn,48.0
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,fn,50.0
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,fn,45.0
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,fn,51.0
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,fn,56.0
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,fn,56.0
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,fn,75.0
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,fn,76.0
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,fn,65.0
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,fn,122.0
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,fn,122.0
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,fn,119.0
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,fn,120.0
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,fn,89.0
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,fn,89.0
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,fn,12.6
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,fn,13.4
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,fn,19.0
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,fn,12.8
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,fn,12.4
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,fn,15.6
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",accuracy,0.7546111926220918
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",accuracy,0.709337665059736
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",accuracy,0.7020540767134773
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",accuracy,0.731240830014672
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",accuracy,0.7210228463634458
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",accuracy,0.742559211905261
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",accuracy,0.5014671976524837
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",accuracy,0.3957765667574932
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",accuracy,0.6852375185035662
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",accuracy,0.6845646615529538
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",accuracy,0.6209123940250303
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",accuracy,0.6015341138473961
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",accuracy,0.7377203606513255
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",accuracy,0.6468846723186651
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",accuracy,0.7962589153545956
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",accuracy,0.8277486206432513
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",accuracy,0.6533632286995515
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",accuracy,0.7294795668878798
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,accuracy,0.4467616851813037
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,accuracy,0.4460280863550618
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,accuracy,0.4627960595263047
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,accuracy,0.4696080486271222
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,accuracy,0.4914588136658981
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,accuracy,0.4485432823307482
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,accuracy,0.4829700272479564
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,accuracy,0.5333263466778453
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,accuracy,0.5333263466778453
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,accuracy,0.8948997443143588
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,accuracy,0.8997443143587673
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,accuracy,0.6423092450545014
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,accuracy,0.8815771766922352
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,accuracy,0.8868254609070112
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,accuracy,0.8783474633292961
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,accuracy,0.8827883192033373
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,accuracy,0.6296595343829902
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,accuracy,0.6296595343829902
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,accuracy,0.6894170403587444
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,accuracy,0.6928251121076233
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,accuracy,0.5739910313901346
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,accuracy,0.7117359413202935
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,accuracy,0.7100943066713239
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,accuracy,0.5666084526720223
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",precision,0.0135367425870219
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",precision,0.011062749365252
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",precision,0.0145690714411093
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",precision,0.011010617381046
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",precision,0.0089302679080372
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",precision,0.0110974106041923
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",precision,0.0105637485618659
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",precision,0.0052800138492166
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",precision,0.0401182432432432
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",precision,0.0353341847594721
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",precision,0.0346881569726699
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",precision,0.0317725752508361
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",precision,0.0372670807453416
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",precision,0.0382452193475815
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",precision,0.0413559322033898
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",precision,0.0364212193190815
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",precision,0.0496894409937888
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",precision,0.021656050955414
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,precision,0.0051107325383304
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,precision,0.0051975051975051
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,precision,0.0062256809338521
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,precision,0.0105097731067675
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,precision,0.0107581967213114
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,precision,0.0103881386344319
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,precision,0.0104838709677419
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,precision,0.0110626885685551
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,precision,0.0110626885685551
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,precision,0.0459459459459459
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,precision,0.047008547008547
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,precision,0.0166856276071293
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,precision,0.0489335006273525
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,precision,0.0514511873350923
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,precision,0.0507859733978234
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,precision,0.0517676767676767
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,precision,0.0263254113345521
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,precision,0.0263254113345521
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,precision,0.0494397454860692
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,precision,0.0490063659081714
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,precision,0.030223472459614
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,precision,0.0206758752116049
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,precision,0.0208424588056813
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,precision,0.0126381832366221
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",recall,0.4064516129032258
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",recall,0.3935483870967742
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",recall,0.535483870967742
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",recall,0.3612903225806451
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",recall,0.3032258064516129
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",recall,0.3483870967741935
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",recall,0.6516129032258065
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",recall,0.61
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",recall,0.5900621118012422
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",recall,0.515527950310559
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",recall,0.6149068322981367
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",recall,0.5900621118012422
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",recall,0.4472049689440994
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",recall,0.6335403726708074
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",recall,0.3788819875776397
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",recall,0.4220183486238532
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",recall,0.8333333333333334
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",recall,0.723404255319149
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,recall,0.54
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,recall,0.55
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,recall,0.64
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,recall,0.6903225806451613
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,recall,0.6774193548387096
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,recall,0.7096774193548387
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,recall,0.6709677419354839
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,recall,0.6387096774193548
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,recall,0.6387096774193548
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,recall,0.3119266055045872
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,recall,0.3027522935779816
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,recall,0.4036697247706422
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,recall,0.2422360248447205
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,recall,0.2422360248447205
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,recall,0.2608695652173913
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,recall,0.2546583850931677
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,recall,0.4472049689440994
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,recall,0.4472049689440994
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,recall,0.7375
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,recall,0.7208333333333333
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,recall,0.6041666666666667
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,recall,0.727659574468085
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,recall,0.7361702127659575
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,recall,0.6680851063829787
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",f1,0.0262008733624454
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",f1,0.0215205503616158
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",f1,0.0283663704716336
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",f1,0.021369967563442
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",f1,0.0173495754891103
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",f1,0.0215096594303923
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",f1,0.0207904487443392
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",f1,0.0104694070196515
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",f1,0.0751285092922103
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",f1,0.0661354581673306
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",f1,0.0656716417910447
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",f1,0.0602983179942875
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",f1,0.0688007644529383
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",f1,0.0721357850070721
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",f1,0.0745721271393643
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",f1,0.0670553935860058
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",f1,0.0937866354044548
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",f1,0.0420531849103277
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,f1,0.0101256328520532
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,f1,0.0102976970604755
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,f1,0.0123314065510597
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,f1,0.020704334365325
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,f1,0.021180030257186
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,f1,0.0204765450483991
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,f1,0.0206451612903225
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,f1,0.0217486818980667
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,f1,0.0217486818980667
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,f1,0.0800942285041225
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,f1,0.0813810110974106
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,f1,0.0320466132556445
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,f1,0.081419624217119
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,f1,0.0848748639825897
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,f1,0.0850202429149797
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,f1,0.0860440713536201
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,f1,0.0497237569060773
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,f1,0.0497237569060773
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,f1,0.0926523807611264
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,f1,0.0917503932274027
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,f1,0.0575540332739632
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,f1,0.0401900603099387
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,f1,0.0405152851428746
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,f1,0.0248054182905939
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",kappa,0.0106478512605071
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",kappa,0.0058125512970509
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",kappa,0.0127543388711002
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",kappa,0.005696193427836
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",kappa,0.0015954903102701
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",kappa,0.0058593839463406
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",kappa,0.0048836807625877
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",kappa,8.019075220688603e-05
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",kappa,0.0360164106348003
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",kappa,0.026664234761139
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",kappa,0.0257080631721604
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",kappa,0.0200028495965736
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",kappa,0.0300020514394936
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",kappa,0.0326030430300632
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",kappa,0.0369479427017215
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",kappa,0.0411610970082856
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",kappa,0.0554109517729641
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",kappa,0.0265369765793522
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,kappa,-0.0002587809898277
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,kappa,-8.506044704677861e-05
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,kappa,0.0019728629324666
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,kappa,0.0047804460423148
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,kappa,0.0052743331006347
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,kappa,0.0045395944939525
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,kappa,0.0047266936263485
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,kappa,0.0058750792099408
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,kappa,0.0058750792099408
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,kappa,0.0559548532687314
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,kappa,0.0574461075626904
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,kappa,0.0039868567158127
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,kappa,0.0470666823660529
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,kappa,0.0509554043401281
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,kappa,0.0505841679228733
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,kappa,0.0519016529023678
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,kappa,0.0091762855176863
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,kappa,0.0091762855176863
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,kappa,0.0545159850283155
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,kappa,0.0536117395683425
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,kappa,0.0172712105479897
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,kappa,0.0246226611472642
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,kappa,0.024951184450123
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,kappa,0.0088357113107222
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",commission,0.986463257412978
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",commission,0.988937250634748
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",commission,0.9854309285588908
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",commission,0.988989382618954
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",commission,0.9910697320919628
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",commission,0.9889025893958076
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",commission,0.989436251438134
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",commission,0.9947199861507834
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",commission,0.9598817567567568
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",commission,0.964665815240528
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",commission,0.96531184302733
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",commission,0.968227424749164
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",commission,0.9627329192546584
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",commission,0.9617547806524184
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",commission,0.9586440677966102
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",commission,0.9635787806809184
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",commission,0.9503105590062112
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",commission,0.978343949044586
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,commission,0.9948892674616696
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,commission,0.9948024948024948
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,commission,0.993774319066148
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,commission,0.9894902268932324
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,commission,0.9892418032786884
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,commission,0.989611861365568
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,commission,0.989516129032258
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,commission,0.9889373114314448
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,commission,0.9889373114314448
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,commission,0.954054054054054
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,commission,0.9529914529914528
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,commission,0.9833143723928708
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,commission,0.9510664993726474
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,commission,0.9485488126649076
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,commission,0.9492140266021766
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,commission,0.9482323232323232
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,commission,0.973674588665448
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,commission,0.973674588665448
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,commission,0.9505602545139308
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,commission,0.9509936340918286
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,commission,0.9697765275403858
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,commission,0.979324124788395
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,commission,0.9791575411943187
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,commission,0.987361816763378
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",omission,0.5935483870967742
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",omission,0.6064516129032258
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",omission,0.464516129032258
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",omission,0.6387096774193548
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",omission,0.6967741935483871
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",omission,0.6516129032258065
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",omission,0.3483870967741935
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",omission,0.39
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",omission,0.4099378881987577
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",omission,0.484472049689441
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",omission,0.3850931677018633
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",omission,0.4099378881987577
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",omission,0.5527950310559007
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",omission,0.3664596273291925
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",omission,0.6211180124223603
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",omission,0.5779816513761468
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",omission,0.1666666666666666
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",omission,0.276595744680851
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,omission,0.4599999999999999
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,omission,0.4499999999999999
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,omission,0.36
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,omission,0.3096774193548387
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,omission,0.3225806451612903
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,omission,0.2903225806451612
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,omission,0.3290322580645161
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,omission,0.3612903225806452
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,omission,0.3612903225806452
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,omission,0.6880733944954128
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,omission,0.6972477064220184
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,omission,0.5963302752293578
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,omission,0.7577639751552795
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,omission,0.7577639751552795
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,omission,0.7391304347826086
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,omission,0.7453416149068324
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,omission,0.5527950310559007
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,omission,0.5527950310559007
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,omission,0.2625
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,omission,0.2791666666666667
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,omission,0.3958333333333333
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,omission,0.2723404255319148
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,omission,0.2638297872340425
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,omission,0.3319148936170212
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",auc,0.6454445218890966
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,auc,0.6513910214570918
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",auc,0.6054972827152056
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",auc,0.6493163757947782
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",auc,0.6230746814496958
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",auc,0.582138006370154
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",auc,0.6165671720640288
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",auc,0.616339155315534
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",auc,0.4854743468183733
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",auc,0.6761352277290319
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,auc,0.6850107221885227
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",auc,0.6570403342247131
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",auc,0.6935026100626244
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",auc,0.6665365195178006
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",auc,0.6716763351474195
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",auc,0.6821311097251531
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",auc,0.6231667620699377
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",auc,0.6831291395292308
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",auc,0.8092537427436604
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",auc,0.8077201185404982
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc,0.5401643489254109
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc,0.539759007585335
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc,0.569615992414665
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc,0.6098728866272778
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,auc,0.6158163187053829
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc,0.6096941201331291
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,auc,0.6116106196499994
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc,0.6042433610145892
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,auc,0.6042433610145893
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc,0.695075040909763
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc,0.6924544354202116
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc,0.5743530243153097
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc,0.6159354789101814
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,auc,0.6193268516066195
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc,0.6128170734833016
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,auc,0.6165365195178005
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc,0.5941929310447939
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,auc,0.5941929310447939
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc,0.7757084479071189
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc,0.7738657195233731
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc,0.6168538038496791
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc,0.804765972432965
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc,0.8061679273770854
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc,0.6581803808731683
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",auc_pr,0.0136881819095233
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,auc_pr,0.0183805173647202
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",auc_pr,0.0103299600320359
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",auc_pr,0.013041271692597
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",auc_pr,0.0108542706560474
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",auc_pr,0.0092609175041417
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",auc_pr,0.0113562927215784
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",auc_pr,0.0115382364547745
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",auc_pr,0.004807558436891
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",auc_pr,0.0630395385663636
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,auc_pr,0.0466613555604107
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",auc_pr,0.0422981334847397
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",auc_pr,0.0546776249551673
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",auc_pr,0.0481766646142919
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",auc_pr,0.0421632157756034
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",auc_pr,0.0573285664443058
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",auc_pr,0.0402917203618261
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",auc_pr,0.0359387855780771
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",auc_pr,0.0824327045877918
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",auc_pr,0.0353499049159259
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc_pr,0.0094182130581735
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc_pr,0.008340184104599
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc_pr,0.0065299759953599
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc_pr,0.0120560056180667
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,auc_pr,0.0125324961797883
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc_pr,0.0124847274023202
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,auc_pr,0.0124552076343712
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc_pr,0.0103345334177347
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,auc_pr,0.0103345334177347
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc_pr,0.0325087148586436
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc_pr,0.0328314160781212
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc_pr,0.0183753520085381
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc_pr,0.0368761191327245
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,auc_pr,0.0383326067910799
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc_pr,0.0370231067261526
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,auc_pr,0.0382935704124495
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc_pr,0.0269348164335373
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,auc_pr,0.0269348164335373
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc_pr,0.0791252204021604
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc_pr,0.0796803764726706
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc_pr,0.0434166205114355
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc_pr,0.0700225043047163
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc_pr,0.0784840389554498
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc_pr,0.0164627626749718
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",tasa_base,0.0052399916160134
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",tasa_base,0.0146682815233481
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",tasa_base,0.02152466367713
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",tasa_base,0.008208173244848
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,tasa_base,0.0052399916160134
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,tasa_base,0.0052399916160134
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,tasa_base,0.0052399916160134
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,tasa_base,0.0081219870048207
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,tasa_base,0.0146682815233481
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,tasa_base,0.0146682815233481
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,tasa_base,0.0146682815233481
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,tasa_base,0.021665993809716
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,tasa_base,0.02152466367713
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,tasa_base,0.02152466367713
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,tasa_base,0.02152466367713
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,tasa_base,0.008208173244848
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,tasa_base,0.008208173244848
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,tasa_base,0.008208173244848
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",n,19084.0
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",n,7431.0
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",n,2230.0
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",n,5726.0
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,n,19084.0
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,n,7431.0
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,n,2230.0
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,n,2230.0
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,n,2230.0
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,n,5726.0
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,n,5726.0
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,n,5726.0
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",positivas,100.0
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",positivas,109.0
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",positivas,48.0
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",positivas,47.0
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,positivas,100.0
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,positivas,100.0
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,positivas,100.0
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,positivas,155.0
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,positivas,109.0
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,positivas,109.0
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,positivas,109.0
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,positivas,161.0
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,positivas,48.0
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,positivas,48.0
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,positivas,48.0
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,positivas,47.0
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,positivas,47.0
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,positivas,47.0
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",captura_top5,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,captura_top5,0.1483870967741935
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",captura_top5,0.0451612903225806
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",captura_top5,0.0709677419354838
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",captura_top5,0.0709677419354838
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",captura_top5,0.0193548387096774
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",captura_top5,0.0967741935483871
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",captura_top5,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",captura_top5,0.01
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",captura_top5,0.1614906832298136
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,captura_top5,0.1180124223602484
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",captura_top5,0.1490683229813664
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",captura_top5,0.1304347826086956
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",captura_top5,0.1614906832298136
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",captura_top5,0.124223602484472
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",captura_top5,0.1614906832298136
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",captura_top5,0.1428571428571428
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",captura_top5,0.2018348623853211
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",captura_top5,0.2916666666666667
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",captura_top5,0.2340425531914893
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,captura_top5,0.1
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top5,0.08
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,captura_top5,0.07
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,captura_top5,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,captura_top5,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,captura_top5,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top5,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,captura_top5,0.0451612903225806
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,captura_top5,0.0451612903225806
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,captura_top5,0.146788990825688
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top5,0.146788990825688
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,captura_top5,0.055045871559633
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,captura_top5,0.1180124223602484
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,captura_top5,0.1180124223602484
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,captura_top5,0.1118012422360248
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top5,0.124223602484472
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,captura_top5,0.062111801242236
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,captura_top5,0.062111801242236
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,captura_top5,0.2208333333333333
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,captura_top5,0.2125
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,captura_top5,0.1083333333333333
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,captura_top5,0.3702127659574468
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,captura_top5,0.3659574468085106
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,captura_top5,0.1234042553191489
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",captura_top10,0.1806451612903225
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,captura_top10,0.2516129032258064
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",captura_top10,0.1096774193548387
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",captura_top10,0.1612903225806451
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",captura_top10,0.1032258064516129
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",captura_top10,0.0709677419354838
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",captura_top10,0.1225806451612903
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",captura_top10,0.1612903225806451
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",captura_top10,0.07
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",captura_top10,0.2484472049689441
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,captura_top10,0.2111801242236025
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",captura_top10,0.2360248447204969
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",captura_top10,0.2795031055900621
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",captura_top10,0.2608695652173913
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",captura_top10,0.2236024844720497
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",captura_top10,0.2670807453416149
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",captura_top10,0.2236024844720497
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",captura_top10,0.3027522935779816
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",captura_top10,0.3333333333333333
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",captura_top10,0.4042553191489361
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,captura_top10,0.14
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top10,0.14
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,captura_top10,0.12
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,captura_top10,0.1741935483870967
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,captura_top10,0.1806451612903225
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,captura_top10,0.1935483870967742
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top10,0.1870967741935484
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,captura_top10,0.1419354838709677
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,captura_top10,0.1419354838709677
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,captura_top10,0.3119266055045872
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top10,0.3211009174311927
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,captura_top10,0.1192660550458715
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,captura_top10,0.2360248447204969
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,captura_top10,0.2422360248447205
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,captura_top10,0.2360248447204969
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top10,0.2298136645962732
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,captura_top10,0.0993788819875776
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,captura_top10,0.0993788819875776
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,captura_top10,0.3458333333333333
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,captura_top10,0.3666666666666667
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,captura_top10,0.1791666666666666
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,captura_top10,0.4808510638297872
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,captura_top10,0.4680851063829787
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,captura_top10,0.2
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",captura_top20,0.3354838709677419
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,captura_top20,0.4387096774193548
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",captura_top20,0.2645161290322581
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",captura_top20,0.3741935483870968
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",captura_top20,0.2580645161290322
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",captura_top20,0.2064516129032258
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",captura_top20,0.2516129032258064
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",captura_top20,0.2967741935483871
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",captura_top20,0.16
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",captura_top20,0.4472049689440994
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,captura_top20,0.3850931677018633
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",captura_top20,0.3788819875776397
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",captura_top20,0.4285714285714285
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",captura_top20,0.4409937888198758
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",captura_top20,0.3664596273291925
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",captura_top20,0.4099378881987577
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",captura_top20,0.3788819875776397
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",captura_top20,0.4495412844036697
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",captura_top20,0.6875
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",captura_top20,0.6382978723404256
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,captura_top20,0.24
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top20,0.24
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,captura_top20,0.26
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,captura_top20,0.3096774193548387
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,captura_top20,0.3161290322580645
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,captura_top20,0.3225806451612903
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top20,0.3354838709677419
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,captura_top20,0.2516129032258064
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,captura_top20,0.2516129032258064
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,captura_top20,0.4862385321100917
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top20,0.4954128440366973
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,captura_top20,0.2385321100917431
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,captura_top20,0.4037267080745341
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,captura_top20,0.4037267080745341
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,captura_top20,0.4037267080745341
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,captura_top20,0.4037267080745341
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,captura_top20,0.2236024844720497
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,captura_top20,0.2236024844720497
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,captura_top20,0.5666666666666667
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,captura_top20,0.5583333333333333
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,captura_top20,0.3291666666666667
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,captura_top20,0.6382978723404256
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,captura_top20,0.6382978723404256
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,captura_top20,0.3489361702127659
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0041345824990563
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0037789666677146
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0015799135026733
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0053090788143918
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0057962457663122
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0083076467396155
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0055991317014922
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0016429950947617
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0016429601000699
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0051478713676276
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0032521417988604
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0031512265988549
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0103816601940623
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0072636305865114
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0067361081592116
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0054621434040814
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0014026875660462
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,sd_auc_semillas,0.0014027154892228
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",auc_ic_inf,0.6021468083619774
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,auc_ic_inf,0.6031092290545825
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",auc_ic_inf,0.5655717289906765
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",auc_ic_inf,0.6098732359802931
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",auc_ic_inf,0.58603453652784
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",auc_ic_inf,0.5455099787150284
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",auc_ic_inf,0.5756162842813297
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",auc_ic_inf,0.5777400353443002
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",auc_ic_inf,0.4352056600294985
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",auc_ic_inf,0.6342493613676558
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,auc_ic_inf,0.6468852896699617
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",auc_ic_inf,0.6179525746067819
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",auc_ic_inf,0.6571550744572694
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",auc_ic_inf,0.6265997633429305
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",auc_ic_inf,0.6357909002366571
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",auc_ic_inf,0.6429592813143438
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",auc_ic_inf,0.5747471528531274
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",auc_ic_inf,0.6320441537254823
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",auc_ic_inf,0.7518365223036969
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",auc_ic_inf,0.7550611060532832
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_inf,0.4927485119047619
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_inf,0.4920111738832701
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_inf,0.515446863147914
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5698759711587784
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5759822656480328
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5689942552731003
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5715262849800358
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_inf,0.564070294939153
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5640702949391528
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_inf,0.6414601026440362
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_inf,0.6381444070778276
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5248520231851226
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5694724555093252
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5727631101181577
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5660403513118661
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5695941907951507
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5544343511580818
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_inf,0.5544343511580818
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc_ic_inf,0.7499045218454018
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc_ic_inf,0.7439466849984723
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc_ic_inf,0.5838298197372441
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc_ic_inf,0.7630801047532343
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc_ic_inf,0.7675609655580657
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc_ic_inf,0.6013270241614309
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",auc_ic_sup,0.6837475694403025
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,auc_ic_sup,0.6985849754345186
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",auc_ic_sup,0.6424756347573871
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",auc_ic_sup,0.6872923011116243
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",auc_ic_sup,0.659430060378426
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",auc_ic_sup,0.6174211442078122
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",auc_ic_sup,0.6528889534576575
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",auc_ic_sup,0.6526638337829477
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",auc_ic_sup,0.5374103587231353
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",auc_ic_sup,0.7177550257588832
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,auc_ic_sup,0.7204640123198373
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",auc_ic_sup,0.6976254837800201
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",auc_ic_sup,0.7310218971866002
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",auc_ic_sup,0.7090173178295899
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",auc_ic_sup,0.7096194691021556
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",auc_ic_sup,0.7211973608892153
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",auc_ic_sup,0.6713226951566464
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",auc_ic_sup,0.7345842866414901
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",auc_ic_sup,0.8560776619309501
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",auc_ic_sup,0.8539077339807353
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_sup,0.5944492796565528
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_sup,0.5946460637905604
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6185041482300885
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6508055739699624
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6585969940303239
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6521945845170151
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6545354883017865
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6426709060513055
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6426709060513055
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_sup,0.744604735258076
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_sup,0.7418183606524512
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6183860565995656
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6613863875195434
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6656442604252992
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_sup,0.658867858637983
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6624534161490684
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6325182084974412
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,auc_ic_sup,0.6325182084974412
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc_ic_sup,0.7931561258783991
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc_ic_sup,0.798273754964864
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc_ic_sup,0.6736174763214177
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,auc_ic_sup,0.8422426033951137
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,auc_ic_sup,0.8457474907554147
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,auc_ic_sup,0.6906089250055262
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",ap_ic_inf,0.011310759148544
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,ap_ic_inf,0.0143091073756105
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",ap_ic_inf,0.0092379904616218
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",ap_ic_inf,0.0112880305515172
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",ap_ic_inf,0.0096423835911097
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",ap_ic_inf,0.0084392354641277
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",ap_ic_inf,0.0098013276325227
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",ap_ic_inf,0.0100155223774799
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",ap_ic_inf,0.0043548762845297
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",ap_ic_inf,0.0438015454022536
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,ap_ic_inf,0.0348775259002137
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",ap_ic_inf,0.0340763322767571
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",ap_ic_inf,0.0402003251117083
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",ap_ic_inf,0.0378284628623397
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",ap_ic_inf,0.0345173817050714
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",ap_ic_inf,0.0412375181148577
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",ap_ic_inf,0.0326354620918039
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",ap_ic_inf,0.0274060009743927
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",ap_ic_inf,0.0599021723990028
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",ap_ic_inf,0.0234975435778831
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0055887245644277
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0055061112385888
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0054758216517032
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_inf,0.010257636596643
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0105735784972156
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0104094854978533
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0104490962385709
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0092999235576909
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0092999235576909
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0262605991064616
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0263713853393273
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0155136587880559
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0305144223288269
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0312842902537612
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0305336102089025
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0311263991869522
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0239179037744676
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_inf,0.0239179037744676
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,ap_ic_inf,0.0504291688735062
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,ap_ic_inf,0.0548448898793359
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,ap_ic_inf,0.030684680970881
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,ap_ic_inf,0.0437128176518936
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,ap_ic_inf,0.0457403894713108
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,ap_ic_inf,0.0105450184244981
+"Tablas 3, 7 y 8 (resumen)",0,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper",ap_ic_sup,0.0176903540040106
+"Tablas 3, 7 y 8 (resumen)",1,Sol2Zac | Área | área (ha) | sin entrenamiento | nan | nan,ap_ic_sup,0.0284170890147889
+"Tablas 3, 7 y 8 (resumen)",2,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | sol2zac_paper_s1",ap_ic_sup,0.0121122773886817
+"Tablas 3, 7 y 8 (resumen)",3,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | sol2zac_paper_s2",ap_ic_sup,0.0169952761037141
+"Tablas 3, 7 y 8 (resumen)",4,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | sol2zac_paper_s3",ap_ic_sup,0.0129194284253054
+"Tablas 3, 7 y 8 (resumen)",5,"Sol2Zac | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | sol2zac_paper_s4",ap_ic_sup,0.0105640794648303
+"Tablas 3, 7 y 8 (resumen)",6,"Sol2Zac | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | sol2zac_paper_sinmascara",ap_ic_sup,0.0141538193049416
+"Tablas 3, 7 y 8 (resumen)",7,"Sol2Zac | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small",ap_ic_sup,0.0145440091706827
+"Tablas 3, 7 y 8 (resumen)",8,"Sol2Zac (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | sol2zac_small_r0",ap_ic_sup,0.0057551652689083
+"Tablas 3, 7 y 8 (resumen)",9,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper",ap_ic_sup,0.0962618290349892
+"Tablas 3, 7 y 8 (resumen)",10,Zac2Sol | Área | área (ha) | sin entrenamiento | nan | nan,ap_ic_sup,0.0648016592210983
+"Tablas 3, 7 y 8 (resumen)",11,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 1.0 | zac2sol_paper_s1",ap_ic_sup,0.0601273457763652
+"Tablas 3, 7 y 8 (resumen)",12,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 2.0 | zac2sol_paper_s2",ap_ic_sup,0.0843416996415236
+"Tablas 3, 7 y 8 (resumen)",13,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 3.0 | zac2sol_paper_s3",ap_ic_sup,0.0669376994842862
+"Tablas 3, 7 y 8 (resumen)",14,"Zac2Sol | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | 4.0 | zac2sol_paper_s4",ap_ic_sup,0.0561166996853981
+"Tablas 3, 7 y 8 (resumen)",15,"Zac2Sol | LSTM-FCN | fusionado-sinmascara | artículo (bs 512, lr 1e-4, 200 ép.) | 0.0 | zac2sol_paper_sinmascara",ap_ic_sup,0.0845188426111772
+"Tablas 3, 7 y 8 (resumen)",16,"Zac2Sol | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small",ap_ic_sup,0.0556079343176522
+"Tablas 3, 7 y 8 (resumen)",17,"Zac2Sol (r0) | LSTM-FCN | fusionado | pocos datos (bs 32, lr 1e-3, 100 ép.) | 0.0 | zac2sol_small_r0",ap_ic_sup,0.0527963041359264
+"Tablas 3, 7 y 8 (resumen)",18,"Solola_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Solola_intra_paper",ap_ic_sup,0.1294635393511599
+"Tablas 3, 7 y 8 (resumen)",19,"Zacapa_intra (r45) | LSTM-FCN | fusionado | artículo (bs 512, lr 1e-4, 200 ép.) | nan | lstm_intra_Zacapa_intra_paper",ap_ic_sup,0.0716317787527469
+"Tablas 3, 7 y 8 (resumen)",20,Sol2Zac (r0) | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0272186904262542
+"Tablas 3, 7 y 8 (resumen)",21,Sol2Zac (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0203440825038079
+"Tablas 3, 7 y 8 (resumen)",22,Sol2Zac (r0) | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0090643774459446
+"Tablas 3, 7 y 8 (resumen)",23,Sol2Zac | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0158210808152512
+"Tablas 3, 7 y 8 (resumen)",24,Sol2Zac | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0168167029669034
+"Tablas 3, 7 y 8 (resumen)",25,Sol2Zac | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0167554588587422
+"Tablas 3, 7 y 8 (resumen)",26,Sol2Zac | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0165983446738182
+"Tablas 3, 7 y 8 (resumen)",27,Sol2Zac | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0122356938773749
+"Tablas 3, 7 y 8 (resumen)",28,Sol2Zac | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0122356938773749
+"Tablas 3, 7 y 8 (resumen)",29,Zac2Sol (r0) | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0430157650643418
+"Tablas 3, 7 y 8 (resumen)",30,Zac2Sol (r0) | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0437834122437707
+"Tablas 3, 7 y 8 (resumen)",31,Zac2Sol (r0) | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_sup,0.031551840508082
+"Tablas 3, 7 y 8 (resumen)",32,Zac2Sol | RF | espectral-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0474274964265573
+"Tablas 3, 7 y 8 (resumen)",33,Zac2Sol | RF | espectral | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0503339402428898
+"Tablas 3, 7 y 8 (resumen)",34,Zac2Sol | RF | fusionado-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0477790964969844
+"Tablas 3, 7 y 8 (resumen)",35,Zac2Sol | RF | fusionado | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0508987435669107
+"Tablas 3, 7 y 8 (resumen)",36,Zac2Sol | RF | topografia-sinmascara | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0338709709436672
+"Tablas 3, 7 y 8 (resumen)",37,Zac2Sol | RF | topografia | 5 semillas promediadas | nan | nan,ap_ic_sup,0.0338709709436672
+"Tablas 3, 7 y 8 (resumen)",38,Solola_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,ap_ic_sup,0.0949597832377002
+"Tablas 3, 7 y 8 (resumen)",39,Solola_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,ap_ic_sup,0.0942738055950552
+"Tablas 3, 7 y 8 (resumen)",40,Solola_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,ap_ic_sup,0.0745638630831364
+"Tablas 3, 7 y 8 (resumen)",41,Zacapa_intra (r45) | RF | espectral | media de 5 particiones (rango) | nan | nan,ap_ic_sup,0.1007489657853555
+"Tablas 3, 7 y 8 (resumen)",42,Zacapa_intra (r45) | RF | fusionado | media de 5 particiones (rango) | nan | nan,ap_ic_sup,0.1227860728813611
+"Tablas 3, 7 y 8 (resumen)",43,Zacapa_intra (r45) | RF | topografia | media de 5 particiones (rango) | nan | nan,ap_ic_sup,0.0210438041818435
+Tabla 4 (quintiles de área),0,Solola | Q1,area_min,1.0125
+Tabla 4 (quintiles de área),1,Solola | Q2,area_min,4.0204
+Tabla 4 (quintiles de área),2,Solola | Q3,area_min,8.6029
+Tabla 4 (quintiles de área),3,Solola | Q4,area_min,13.95
+Tabla 4 (quintiles de área),4,Solola | Q5,area_min,21.9825
+Tabla 4 (quintiles de área),5,Zacapa | Q1,area_min,1.0125
+Tabla 4 (quintiles de área),6,Zacapa | Q2,area_min,4.3875
+Tabla 4 (quintiles de área),7,Zacapa | Q3,area_min,9.1125
+Tabla 4 (quintiles de área),8,Zacapa | Q4,area_min,14.2919
+Tabla 4 (quintiles de área),9,Zacapa | Q5,area_min,21.8577
+Tabla 4 (quintiles de área),0,Solola | Q1,area_max,4.005
+Tabla 4 (quintiles de área),1,Solola | Q2,area_max,8.595
+Tabla 4 (quintiles de área),2,Solola | Q3,area_max,13.9275
+Tabla 4 (quintiles de área),3,Solola | Q4,area_max,21.96
+Tabla 4 (quintiles de área),4,Solola | Q5,area_max,126.81
+Tabla 4 (quintiles de área),5,Zacapa | Q1,area_max,4.365
+Tabla 4 (quintiles de área),6,Zacapa | Q2,area_max,9.09
+Tabla 4 (quintiles de área),7,Zacapa | Q3,area_max,14.2875
+Tabla 4 (quintiles de área),8,Zacapa | Q4,area_max,21.8475
+Tabla 4 (quintiles de área),9,Zacapa | Q5,area_max,117.405
+Tabla 4 (quintiles de área),0,Solola | Q1,positivas,7.0
+Tabla 4 (quintiles de área),1,Solola | Q2,positivas,16.0
+Tabla 4 (quintiles de área),2,Solola | Q3,positivas,30.0
+Tabla 4 (quintiles de área),3,Solola | Q4,positivas,46.0
+Tabla 4 (quintiles de área),4,Solola | Q5,positivas,62.0
+Tabla 4 (quintiles de área),5,Zacapa | Q1,positivas,19.0
+Tabla 4 (quintiles de área),6,Zacapa | Q2,positivas,20.0
+Tabla 4 (quintiles de área),7,Zacapa | Q3,positivas,20.0
+Tabla 4 (quintiles de área),8,Zacapa | Q4,positivas,28.0
+Tabla 4 (quintiles de área),9,Zacapa | Q5,positivas,68.0
+Tabla 4 (quintiles de área),0,Solola | Q1,unidades,1487.0
+Tabla 4 (quintiles de área),1,Solola | Q2,unidades,1488.0
+Tabla 4 (quintiles de área),2,Solola | Q3,unidades,1489.0
+Tabla 4 (quintiles de área),3,Solola | Q4,unidades,1482.0
+Tabla 4 (quintiles de área),4,Solola | Q5,unidades,1485.0
+Tabla 4 (quintiles de área),5,Zacapa | Q1,unidades,3820.0
+Tabla 4 (quintiles de área),6,Zacapa | Q2,unidades,3816.0
+Tabla 4 (quintiles de área),7,Zacapa | Q3,unidades,3825.0
+Tabla 4 (quintiles de área),8,Zacapa | Q4,unidades,3806.0
+Tabla 4 (quintiles de área),9,Zacapa | Q5,unidades,3817.0
+Tabla 4 (quintiles de área),0,Solola | Q1,tasa,0.0047074646940147
+Tabla 4 (quintiles de área),1,Solola | Q2,tasa,0.010752688172043
+Tabla 4 (quintiles de área),2,Solola | Q3,tasa,0.0201477501678979
+Tabla 4 (quintiles de área),3,Solola | Q4,tasa,0.0310391363022942
+Tabla 4 (quintiles de área),4,Solola | Q5,tasa,0.0417508417508417
+Tabla 4 (quintiles de área),5,Zacapa | Q1,tasa,0.0049738219895287
+Tabla 4 (quintiles de área),6,Zacapa | Q2,tasa,0.0052410901467505
+Tabla 4 (quintiles de área),7,Zacapa | Q3,tasa,0.0052287581699346
+Tabla 4 (quintiles de área),8,Zacapa | Q4,tasa,0.0073568050446663
+Tabla 4 (quintiles de área),9,Zacapa | Q5,tasa,0.0178150379879486
+Tabla 5 (diagnóstico de área),0,Zac2Sol | LSTM-FCN artículo,auc,0.6761352277290319
+Tabla 5 (diagnóstico de área),1,Zac2Sol | LSTM-FCN pocos datos,auc,0.6231667620699377
+Tabla 5 (diagnóstico de área),2,Zac2Sol | RF fusionado,auc,0.6165365195178005
+Tabla 5 (diagnóstico de área),3,Zac2Sol | RF espectral,auc,0.6193268516066195
+Tabla 5 (diagnóstico de área),4,Zac2Sol | RF topografía,auc,0.5941929310447939
+Tabla 5 (diagnóstico de área),5,Sol2Zac | LSTM-FCN artículo,auc,0.6454445218890966
+Tabla 5 (diagnóstico de área),6,Sol2Zac | LSTM-FCN pocos datos,auc,0.616339155315534
+Tabla 5 (diagnóstico de área),7,Sol2Zac | RF fusionado,auc,0.6116106196499994
+Tabla 5 (diagnóstico de área),8,Sol2Zac | RF espectral,auc,0.6158163187053829
+Tabla 5 (diagnóstico de área),9,Sol2Zac | RF topografía,auc,0.6042433610145893
+Tabla 5 (diagnóstico de área),0,Zac2Sol | LSTM-FCN artículo,rho_area,0.1982826618405697
+Tabla 5 (diagnóstico de área),1,Zac2Sol | LSTM-FCN pocos datos,rho_area,0.1072277131371508
+Tabla 5 (diagnóstico de área),2,Zac2Sol | RF fusionado,rho_area,0.0486014682709459
+Tabla 5 (diagnóstico de área),3,Zac2Sol | RF espectral,rho_area,0.0547355439376829
+Tabla 5 (diagnóstico de área),4,Zac2Sol | RF topografía,rho_area,0.0318656483747216
+Tabla 5 (diagnóstico de área),5,Sol2Zac | LSTM-FCN artículo,rho_area,0.1633510507243421
+Tabla 5 (diagnóstico de área),6,Sol2Zac | LSTM-FCN pocos datos,rho_area,0.1122618563592289
+Tabla 5 (diagnóstico de área),7,Sol2Zac | RF fusionado,rho_area,0.0180896988182855
+Tabla 5 (diagnóstico de área),8,Sol2Zac | RF espectral,rho_area,0.0190100893657838
+Tabla 5 (diagnóstico de área),9,Sol2Zac | RF topografía,rho_area,0.1257257523007777
+Tabla 5 (diagnóstico de área),0,Zac2Sol | LSTM-FCN artículo,auc_estratos_area,0.6461265492532277
+Tabla 5 (diagnóstico de área),1,Zac2Sol | LSTM-FCN pocos datos,auc_estratos_area,0.6051742743418187
+Tabla 5 (diagnóstico de área),2,Zac2Sol | RF fusionado,auc_estratos_area,0.6108263974637461
+Tabla 5 (diagnóstico de área),3,Zac2Sol | RF espectral,auc_estratos_area,0.6124006303926901
+Tabla 5 (diagnóstico de área),4,Zac2Sol | RF topografía,auc_estratos_area,0.5864091558826336
+Tabla 5 (diagnóstico de área),5,Sol2Zac | LSTM-FCN artículo,auc_estratos_area,0.6313194553101477
+Tabla 5 (diagnóstico de área),6,Sol2Zac | LSTM-FCN pocos datos,auc_estratos_area,0.6034547701267788
+Tabla 5 (diagnóstico de área),7,Sol2Zac | RF fusionado,auc_estratos_area,0.6085179382016085
+Tabla 5 (diagnóstico de área),8,Sol2Zac | RF espectral,auc_estratos_area,0.6124447438323546
+Tabla 5 (diagnóstico de área),9,Sol2Zac | RF topografía,auc_estratos_area,0.5877185117070276
+Tabla 5 (diagnóstico de área),0,Zac2Sol | LSTM-FCN artículo,auc_area_mas_modelo,0.7312058403889036
+Tabla 5 (diagnóstico de área),1,Zac2Sol | LSTM-FCN pocos datos,auc_area_mas_modelo,0.7041671294437277
+Tabla 5 (diagnóstico de área),2,Zac2Sol | RF fusionado,auc_area_mas_modelo,0.6959546165215682
+Tabla 5 (diagnóstico de área),3,Zac2Sol | RF espectral,auc_area_mas_modelo,0.697239570428973
+Tabla 5 (diagnóstico de área),4,Zac2Sol | RF topografía,auc_area_mas_modelo,0.6979204934769794
+Tabla 5 (diagnóstico de área),5,Sol2Zac | LSTM-FCN artículo,auc_area_mas_modelo,0.6910282737359812
+Tabla 5 (diagnóstico de área),6,Sol2Zac | LSTM-FCN pocos datos,auc_area_mas_modelo,0.6745614767577995
+Tabla 5 (diagnóstico de área),7,Sol2Zac | RF fusionado,auc_area_mas_modelo,0.6812874595900811
+Tabla 5 (diagnóstico de área),8,Sol2Zac | RF espectral,auc_area_mas_modelo,0.6851242077781319
+Tabla 5 (diagnóstico de área),9,Sol2Zac | RF topografía,auc_area_mas_modelo,0.6729282088074451
+Tabla 5 (diagnóstico de área),0,Zac2Sol | LSTM-FCN artículo,ap_area_mas_modelo,0.057735228935336
+Tabla 5 (diagnóstico de área),1,Zac2Sol | LSTM-FCN pocos datos,ap_area_mas_modelo,0.0553086617696143
+Tabla 5 (diagnóstico de área),2,Zac2Sol | RF fusionado,ap_area_mas_modelo,0.0547321781620178
+Tabla 5 (diagnóstico de área),3,Zac2Sol | RF espectral,ap_area_mas_modelo,0.0551391341236948
+Tabla 5 (diagnóstico de área),4,Zac2Sol | RF topografía,ap_area_mas_modelo,0.0404100882794913
+Tabla 5 (diagnóstico de área),5,Sol2Zac | LSTM-FCN artículo,ap_area_mas_modelo,0.0228942437655749
+Tabla 5 (diagnóstico de área),6,Sol2Zac | LSTM-FCN pocos datos,ap_area_mas_modelo,0.0208214772125084
+Tabla 5 (diagnóstico de área),7,Sol2Zac | RF fusionado,ap_area_mas_modelo,0.017555317487749
+Tabla 5 (diagnóstico de área),8,Sol2Zac | RF espectral,ap_area_mas_modelo,0.0178486381358336
+Tabla 5 (diagnóstico de área),9,Sol2Zac | RF topografía,ap_area_mas_modelo,0.0149289682429948
+Sec. 4.4 (importancias RF),0,Zac2Sol | R,importancia,0.1357733154188769
+Sec. 4.4 (importancias RF),1,Zac2Sol | G,importancia,0.104408487978865
+Sec. 4.4 (importancias RF),2,Zac2Sol | B,importancia,0.1587750108012815
+Sec. 4.4 (importancias RF),3,Zac2Sol | NIR,importancia,0.2380287717452891
+Sec. 4.4 (importancias RF),4,Zac2Sol | NDVI,importancia,0.1370074804479727
+Sec. 4.4 (importancias RF),5,Zac2Sol | BSI,importancia,0.1845678911574431
+Sec. 4.4 (importancias RF),6,Zac2Sol | máscara,importancia,0.0332003282644961
+Sec. 4.4 (importancias RF),7,Zac2Sol | PCs topográficos,importancia,0.0082387141857752
+Sec. 4.4 (importancias RF),8,Sol2Zac | R,importancia,0.1312117084721141
+Sec. 4.4 (importancias RF),9,Sol2Zac | G,importancia,0.0884837720447547
+Sec. 4.4 (importancias RF),10,Sol2Zac | B,importancia,0.1708836687562352
+Sec. 4.4 (importancias RF),11,Sol2Zac | NIR,importancia,0.1413714544321772
+Sec. 4.4 (importancias RF),12,Sol2Zac | NDVI,importancia,0.2988640646836199
+Sec. 4.4 (importancias RF),13,Sol2Zac | BSI,importancia,0.1510301719955503
+Sec. 4.4 (importancias RF),14,Sol2Zac | máscara,importancia,0.0125008175970953
+Sec. 4.4 (importancias RF),15,Sol2Zac | PCs topográficos,importancia,0.0056543420184529
+Sec. 4.4 (importancias RF),0,Zac2Sol | R,en_lluvias,0.6743436965256543
+Sec. 4.4 (importancias RF),1,Zac2Sol | G,en_lluvias,0.5957829258144741
+Sec. 4.4 (importancias RF),2,Zac2Sol | B,en_lluvias,0.512532757800626
+Sec. 4.4 (importancias RF),3,Zac2Sol | NIR,en_lluvias,0.5862820681290573
+Sec. 4.4 (importancias RF),4,Zac2Sol | NDVI,en_lluvias,0.6608956084288372
+Sec. 4.4 (importancias RF),5,Zac2Sol | BSI,en_lluvias,0.6660220528441736
+Sec. 4.4 (importancias RF),6,Zac2Sol | máscara,en_lluvias,0.5094403087938957
+Sec. 4.4 (importancias RF),8,Sol2Zac | R,en_lluvias,0.5283536014433716
+Sec. 4.4 (importancias RF),9,Sol2Zac | G,en_lluvias,0.503265519205
+Sec. 4.4 (importancias RF),10,Sol2Zac | B,en_lluvias,0.5839836245414884
+Sec. 4.4 (importancias RF),11,Sol2Zac | NIR,en_lluvias,0.5680031100690921
+Sec. 4.4 (importancias RF),12,Sol2Zac | NDVI,en_lluvias,0.4680857682218263
+Sec. 4.4 (importancias RF),13,Sol2Zac | BSI,en_lluvias,0.5600163995325587
+Sec. 4.4 (importancias RF),14,Sol2Zac | máscara,en_lluvias,0.4644332644137724
+Tabla 8 (semillas LSTM),0,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",n_semillas,1.0
+Tabla 8 (semillas LSTM),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",n_semillas,5.0
+Tabla 8 (semillas LSTM),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",n_semillas,1.0
+Tabla 8 (semillas LSTM),3,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",n_semillas,1.0
+Tabla 8 (semillas LSTM),4,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",n_semillas,1.0
+Tabla 8 (semillas LSTM),5,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",n_semillas,5.0
+Tabla 8 (semillas LSTM),6,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",n_semillas,1.0
+Tabla 8 (semillas LSTM),7,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",n_semillas,1.0
+Tabla 8 (semillas LSTM),0,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_media,0.4854743468183733
+Tabla 8 (semillas LSTM),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",auc_media,0.621094173643786
+Tabla 8 (semillas LSTM),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",auc_media,0.6165671720640288
+Tabla 8 (semillas LSTM),3,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_media,0.616339155315534
+Tabla 8 (semillas LSTM),4,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_media,0.6831291395292308
+Tabla 8 (semillas LSTM),5,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",auc_media,0.6729782053363179
+Tabla 8 (semillas LSTM),6,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",auc_media,0.6821311097251531
+Tabla 8 (semillas LSTM),7,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_media,0.6231667620699377
+Tabla 8 (semillas LSTM),0,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_min,0.4854743468183733
+Tabla 8 (semillas LSTM),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",auc_min,0.582138006370154
+Tabla 8 (semillas LSTM),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",auc_min,0.6165671720640288
+Tabla 8 (semillas LSTM),3,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_min,0.616339155315534
+Tabla 8 (semillas LSTM),4,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_min,0.6831291395292308
+Tabla 8 (semillas LSTM),5,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",auc_min,0.6570403342247131
+Tabla 8 (semillas LSTM),6,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",auc_min,0.6821311097251531
+Tabla 8 (semillas LSTM),7,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_min,0.6231667620699377
+Tabla 8 (semillas LSTM),0,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_max,0.4854743468183733
+Tabla 8 (semillas LSTM),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",auc_max,0.6493163757947782
+Tabla 8 (semillas LSTM),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",auc_max,0.6165671720640288
+Tabla 8 (semillas LSTM),3,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_max,0.616339155315534
+Tabla 8 (semillas LSTM),4,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_max,0.6831291395292308
+Tabla 8 (semillas LSTM),5,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",auc_max,0.6935026100626244
+Tabla 8 (semillas LSTM),6,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",auc_max,0.6821311097251531
+Tabla 8 (semillas LSTM),7,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",auc_max,0.6231667620699377
+Tabla 8 (semillas LSTM),0,"Sol2Zac | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",ap_media,0.004807558436891
+Tabla 8 (semillas LSTM),1,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",ap_media,0.011434920358869
+Tabla 8 (semillas LSTM),2,"Sol2Zac | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",ap_media,0.0113562927215784
+Tabla 8 (semillas LSTM),3,"Sol2Zac | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",ap_media,0.0115382364547745
+Tabla 8 (semillas LSTM),4,"Zac2Sol | r0 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",ap_media,0.0359387855780771
+Tabla 8 (semillas LSTM),5,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | False",ap_media,0.0500710354792332
+Tabla 8 (semillas LSTM),6,"Zac2Sol | r45 | artículo (bs 512, lr 1e-4, 200 ép.) | True",ap_media,0.0573285664443058
+Tabla 8 (semillas LSTM),7,"Zac2Sol | r45 | pocos datos (bs 32, lr 1e-3, 100 ép.) | False",ap_media,0.0402917203618261

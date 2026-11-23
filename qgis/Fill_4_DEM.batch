@@ -1,0 +1,69 @@
+{
+  "format": "batch_3.40",
+  "rows": [
+    {
+      "PARAMETERS": {
+        "input": "<RUTA_BASE>/DEM_entorno_solola.tif",
+        "format": 0,
+        "-f": false,
+        "GRASS_REGION_PARAMETER": null,
+        "GRASS_REGION_CELLSIZE_PARAMETER": 0.0,
+        "GRASS_RASTER_FORMAT_OPT": "",
+        "GRASS_RASTER_FORMAT_META": ""
+      },
+      "OUTPUTS": {
+        "output": "<RUTA_BASE>/Solola/Solola_normal_fill.tif",
+        "direction": "<RUTA_BASE>/Solola/Solola_normal_dir_fill.tif",
+        "areas": "<RUTA_BASE>/Solola/Solola_normal_problemas.tif"
+      }
+    },
+    {
+      "PARAMETERS": {
+        "input": "<RUTA_BASE>/Solola/DEM_Solola_entorno_invertido_15m.tif",
+        "format": 0,
+        "-f": false,
+        "GRASS_REGION_PARAMETER": null,
+        "GRASS_REGION_CELLSIZE_PARAMETER": 0.0,
+        "GRASS_RASTER_FORMAT_OPT": "",
+        "GRASS_RASTER_FORMAT_META": ""
+      },
+      "OUTPUTS": {
+        "output": "<RUTA_BASE>/Solola/Solola_invertido_fill.tif",
+        "direction": "<RUTA_BASE>/Solola/Solola_invertido_dir_fill.tif",
+        "areas": "<RUTA_BASE>/Solola/Solola_invertido_problemas.tif"
+      }
+    },
+    {
+      "PARAMETERS": {
+        "input": "<RUTA_BASE>/Zacapa/DEM_entorno_zacapa.tif",
+        "format": 0,
+        "-f": false,
+        "GRASS_REGION_PARAMETER": null,
+        "GRASS_REGION_CELLSIZE_PARAMETER": 0.0,
+        "GRASS_RASTER_FORMAT_OPT": "",
+        "GRASS_RASTER_FORMAT_META": ""
+      },
+      "OUTPUTS": {
+        "output": "<RUTA_BASE>/Zacapa/Zacapa_normal_fill.tif",
+        "direction": "<RUTA_BASE>/Zacapa/Zacapa_normal_dir_fill.tif",
+        "areas": "<RUTA_BASE>/Zacapa/Zacapa_normal_problemas.tif"
+      }
+    },
+    {
+      "PARAMETERS": {
+        "input": "<RUTA_BASE>/Zacapa/DEM_Zacapa_entorno_invertido_15m.tif",
+        "format": 0,
+        "-f": false,
+        "GRASS_REGION_PARAMETER": null,
+        "GRASS_REGION_CELLSIZE_PARAMETER": 0.0,
+        "GRASS_RASTER_FORMAT_OPT": "",
+        "GRASS_RASTER_FORMAT_META": ""
+      },
+      "OUTPUTS": {
+        "output": "<RUTA_BASE>/Zacapa/Zacapa_invertido_fill.tif",
+        "direction": "<RUTA_BASE>/Zacapa/Zacapa_invertido_dir_fill.tif",
+        "areas": "<RUTA_BASE>/Zacapa/Zacapa_invertido_problemas.tif"
+      }
+    }
+  ]
+}

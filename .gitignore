@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+*.egg-info/
+.DS_Store
+
+# Datos de uso exclusivo del equipo: NUNCA al repositorio público (D27, D35; ver data/README.md)
+*.tif
+*.tiff
+*.aux.xml
+*.tfw
+*.ovr
+*.adf
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.qix
+*.gpkg
+*.gpkg-shm
+*.gpkg-wal
+Shape_WGS84/
+dem_nacional/
+
+# Datos pesados o intermedios (ver data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Respaldos y paquetes de Drive
+resultados_respaldo_*/
+*.zip
+
+# Pesos de modelos: solo se versionan los de resultados/
+*.pt
+*.pth
+!resultados/**/model.pt
+
+# Archivos de QGIS
+*.qgz~
+*.qgs~
+.qgis_backup/
