@@ -4,8 +4,8 @@ title: "GeoSense: mapeo de deslizamientos en Sololá y Zacapa con series Landsat
 type: software
 authors:
   - name: "Equipo GeoSense, Universidad del Valle de Guatemala"
-repository-code: "https://github.com/Sergio2303/GeoSense"
-url: "https://github.com/Sergio2303/GeoSense"
+repository-code: "https://github.com/sergiopalaciossp/GeoSense"
+url: "https://github.com/sergiopalaciossp/GeoSense"
 license: MIT
 date-released: "2026-11-22"
 keywords:

@@ -1,6 +1,6 @@
 # GeoSense · Mapeo de deslizamientos en Sololá y Zacapa con Landsat 8/9 y topografía
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sergio2303/GeoSense/blob/main/notebooks/geosense_colab.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sergiopalaciossp/GeoSense/blob/main/notebooks/geosense_colab.ipynb)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 
 Réplica adaptada a Guatemala de **Wen & Teo (2025)**: se fusionan series de tiempo de imágenes **Landsat 8 + 9** con variables del **relieve** para identificar, por **unidad de ladera**, dónde se han reportado deslizamientos entre 2022 y 2025. Se compara un **LSTM-FCN** (red neuronal para series de tiempo) con un **Random Forest** como línea base.
@@ -148,7 +148,7 @@ Abrir [`notebooks/geosense_colab.ipynb`](notebooks/geosense_colab.ipynb) con el 
 ### En una computadora
 
 ```bash
-git clone https://github.com/Sergio2303/GeoSense.git
+git clone https://github.com/sergiopalaciossp/GeoSense.git
 cd GeoSense
 python -m venv .venv && source .venv/bin/activate      # o: conda env create -f environment.yml
 pip install -r requirements.txt
@@ -190,7 +190,7 @@ GeoSense/
 ## 9. Equipo y contacto
 
 **Equipo GeoSense** · Universidad del Valle de Guatemala.
-Contacto: Sergio ([@Sergio2303](https://github.com/Sergio2303)) · **sergio.palaciossp9@gmail.com**
+Contacto: Sergio ([@sergiopalaciossp](https://github.com/sergiopalaciossp)) · **sergio.palaciossp9@gmail.com**
 
 El código QR del póster que apunta a este repositorio está en [`docs/poster/`](docs/poster/).
 
@@ -212,4 +212,4 @@ Este repositorio se distribuye bajo la licencia **MIT** ([`LICENSE`](LICENSE)). 
 
 ### Cómo citar este repositorio
 
-Equipo GeoSense (2026). *GeoSense: mapeo de deslizamientos en Sololá y Zacapa con series Landsat 8/9 y topografía* [Software]. Universidad del Valle de Guatemala. https://github.com/Sergio2303/GeoSense (también en [`CITATION.cff`](CITATION.cff)).
+Equipo GeoSense (2026). *GeoSense: mapeo de deslizamientos en Sololá y Zacapa con series Landsat 8/9 y topografía* [Software]. Universidad del Valle de Guatemala. https://github.com/sergiopalaciossp/GeoSense (también en [`CITATION.cff`](CITATION.cff)).
