@@ -204,11 +204,66 @@ Este repositorio se distribuye bajo la licencia **MIT** ([`LICENSE`](LICENSE)). 
 
 ## 11. Referencias
 
-- Wen, T.-H., & Teo, T.-A. (2025). An object-based spectral and elevation feature fusion framework for landslide mapping using time-series Landsat-8 imagery. *Geomatics, Natural Hazards and Risk, 16*(1), 2471014. https://doi.org/10.1080/19475705.2025.2471014
-- Karim, F., Majumdar, S., Darabi, H., & Chen, S. (2018). LSTM fully convolutional networks for time series classification. *IEEE Access, 6*, 1662–1669. https://doi.org/10.1109/ACCESS.2017.2779939
-- Karim, F., Majumdar, S., Darabi, H., & Harford, S. (2019). Multivariate LSTM-FCNs for time series classification. *Neural Networks, 116*, 237–245. https://doi.org/10.1016/j.neunet.2019.04.014
-- Hochreiter, S., & Schmidhuber, J. (1997). Long short-term memory. *Neural Computation, 9*(8), 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735
-- Breiman, L. (2001). Random forests. *Machine Learning, 45*(1), 5–32. https://doi.org/10.1023/A:1010933404324
+Formato APA (7.ª ed.). Al final de cada referencia se indica en qué parte del proyecto se usa.
+
+### Principales
+
+1. Wen, T.-H., & Teo, T.-A. (2025). An object-based spectral and elevation feature fusion framework for landslide mapping using time-series Landsat-8 imagery. *Geomatics, Natural Hazards and Risk, 16*(1), 2471014. https://doi.org/10.1080/19475705.2025.2471014 — *artículo base que se replica.*
+2. Secretaría Ejecutiva de la Coordinadora Nacional para la Reducción de Desastres [SE-CONRED]. (s. f.). *Incidentes* [Conjunto de datos; registros 2008–2025]. Plataforma Institucional de Datos Abiertos de la SE-CONRED. https://datos.conred.gob.gt/dataset/incidentes — *inventario de movimientos en masa usado como etiquetas.*
+
+### Imágenes y preprocesamiento
+
+3. Earth Resources Observation and Science (EROS) Center. (2020). *Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2* [Conjunto de datos]. U.S. Geological Survey. https://doi.org/10.5066/P9OGBGM6 — *imágenes Landsat 8 y 9.*
+4. Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. *Remote Sensing of Environment, 202*, 18–27. https://doi.org/10.1016/j.rse.2017.06.031 — *escenas y series por unidad en Earth Engine.*
+5. Vermote, E., Roger, J.-C., Franch, B., & Skakun, S. (2018). LaSRC (Land Surface Reflectance Code): Overview, application and validation using MODIS, VIIRS, LANDSAT and Sentinel 2 data's. En *IGARSS 2018 – 2018 IEEE International Geoscience and Remote Sensing Symposium* (pp. 8173–8176). IEEE. — *reflectancia de superficie (corrección atmosférica).*
+6. Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Jr., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. *Remote Sensing of Environment, 194*, 379–390. https://doi.org/10.1016/j.rse.2017.03.026 — *máscara de nubes y sombras (CFMask, banda `QA_PIXEL`).*
+
+### Índices espectrales
+
+7. Rouse, J. W., Jr., Haas, R. H., Schell, J. A., & Deering, D. W. (1974). Monitoring vegetation systems in the Great Plains with ERTS. En *Third Earth Resources Technology Satellite-1 Symposium* (NASA SP-351, pp. 309–317). NASA. https://ntrs.nasa.gov/citations/19740022614 — *NDVI.*
+8. Rikimaru, A., Roy, P. S., & Miyatake, S. (2002). Tropical forest cover density mapping. *Tropical Ecology, 43*(1), 39–47. — *índice de suelo desnudo (BSI).*
+
+### Variables topográficas
+
+9. Pawluszek, K., & Borkowski, A. (2017). Impact of DEM-derived factors and analytical hierarchy process on landslide susceptibility mapping in the region of Rożnów Lake, Poland. *Natural Hazards, 86*(2), 919–952. https://doi.org/10.1007/s11069-016-2725-y — *las 8 variables topográficas del artículo base.*
+10. Horn, B. K. P. (1981). Hill shading and the reflectance map. *Proceedings of the IEEE, 69*(1), 14–47. https://doi.org/10.1109/PROC.1981.11918 — *pendiente, aspecto y sombreado.*
+11. Wilson, M. F. J., O'Connell, B., Brown, C., Guinan, J. C., & Grehan, A. J. (2007). Multiscale terrain analysis of multibeam bathymetry data for habitat mapping on the continental slope. *Marine Geodesy, 30*(1–2), 3–35. https://doi.org/10.1080/01490410701295962 — *rugosidad y TPI (definiciones de GDAL).*
+12. Beven, K. J., & Kirkby, M. J. (1979). A physically based, variable contributing area model of basin hydrology. *Hydrological Sciences Bulletin, 24*(1), 43–69. https://doi.org/10.1080/02626667909491834 — *índice topográfico de humedad (TWI).*
+13. Moore, I. D., Grayson, R. B., & Ladson, A. R. (1991). Digital terrain modelling: A review of hydrological, geomorphological, and biological applications. *Hydrological Processes, 5*(1), 3–30. https://doi.org/10.1002/hyp.3360050103 — *índice de poder de la corriente (SPI).*
+14. Jolliffe, I. T., & Cadima, J. (2016). Principal component analysis: A review and recent developments. *Philosophical Transactions of the Royal Society A, 374*(2065), 20150202. https://doi.org/10.1098/rsta.2015.0202 — *PCA de las variables topográficas.*
+
+### Unidades de ladera y segmentación
+
+15. Xie, M., Esaki, T., & Zhou, G. (2004). GIS-based probabilistic mapping of landslide hazard using a three-dimensional deterministic model. *Natural Hazards, 33*(2), 265–282. https://doi.org/10.1023/B:NHAZ.0000037036.01850.0d — *unidades de ladera a partir de divisorias y drenajes.*
+16. Alvioli, M., Mondini, A. C., Fiorucci, F., Cardinali, M., & Marchesini, I. (2018). Topography-driven satellite imagery analysis for landslide mapping. *Geomatics, Natural Hazards and Risk, 9*(1), 544–567. https://doi.org/10.1080/19475705.2018.1458050 — *unidades de ladera como frontera de la segmentación.*
+17. Baatz, M., & Schäpe, A. (2000). Multiresolution segmentation: An optimization approach for high quality multi-scale image segmentation. En J. Strobl, T. Blaschke, & G. Griesebner (Eds.), *Angewandte Geographische Informationsverarbeitung* (pp. 12–23). Wichmann. — *segmentación multirresolución del artículo base.*
+
+### Modelos y entrenamiento
+
+18. Breiman, L. (2001). Random forests. *Machine Learning, 45*(1), 5–32. https://doi.org/10.1023/A:1010933404324 — *Random Forest.*
+19. Hochreiter, S., & Schmidhuber, J. (1997). Long short-term memory. *Neural Computation, 9*(8), 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735 — *LSTM.*
+20. Karim, F., Majumdar, S., Darabi, H., & Chen, S. (2018). LSTM fully convolutional networks for time series classification. *IEEE Access, 6*, 1662–1669. https://doi.org/10.1109/ACCESS.2017.2779939 — *LSTM-FCN.*
+21. Karim, F., Majumdar, S., Darabi, H., & Harford, S. (2019). Multivariate LSTM-FCNs for time series classification. *Neural Networks, 116*, 237–245. https://doi.org/10.1016/j.neunet.2019.04.014 — *LSTM-FCN multivariado con bloques SE.*
+22. Karim, F., Majumdar, S., & Darabi, H. (2019). Insights into LSTM fully convolutional networks for time series classification. *IEEE Access, 7*, 67718–67725. https://doi.org/10.1109/ACCESS.2019.2916828 — *análisis del LSTM-FCN.*
+23. Hu, J., Shen, L., & Sun, G. (2018). Squeeze-and-excitation networks. En *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)* (pp. 7132–7141). https://openaccess.thecvf.com/content_cvpr_2018/papers/Hu_Squeeze-and-Excitation_Networks_CVPR_2018_paper.pdf — *bloques squeeze-and-excitation (SE).*
+24. Ioffe, S., & Szegedy, C. (2015). Batch normalization: Accelerating deep network training by reducing internal covariate shift. En *Proceedings of the 32nd International Conference on Machine Learning* (Vol. 37, pp. 448–456). PMLR. https://proceedings.mlr.press/v37/ioffe15.html — *BatchNorm.*
+25. Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., & Salakhutdinov, R. (2014). Dropout: A simple way to prevent neural networks from overfitting. *Journal of Machine Learning Research, 15*(56), 1929–1958. https://jmlr.org/papers/v15/srivastava14a.html — *dropout.*
+26. Kingma, D. P., & Ba, J. (2015). Adam: A method for stochastic optimization. En *3rd International Conference on Learning Representations (ICLR 2015)*. https://doi.org/10.48550/arXiv.1412.6980 — *optimizador Adam.*
+27. Smith, L. N., & Topin, N. (2019). Super-convergence: Very fast training of neural networks using large learning rates. En *Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications* (Proc. SPIE 11006, 1100612). SPIE. https://doi.org/10.1117/12.2520589 — *tasa de aprendizaje de un ciclo (OneCycleLR).*
+
+### Evaluación
+
+28. Fawcett, T. (2006). An introduction to ROC analysis. *Pattern Recognition Letters, 27*(8), 861–874. https://doi.org/10.1016/j.patrec.2005.10.010 — *curva ROC y AUC.*
+29. Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. *PLOS ONE, 10*(3), e0118432. https://doi.org/10.1371/journal.pone.0118432 — *curva precisión-recall y AP con clases desbalanceadas.*
+30. Cohen, J. (1960). A coefficient of agreement for nominal scales. *Educational and Psychological Measurement, 20*(1), 37–46. https://doi.org/10.1177/001316446002000104 — *kappa.*
+31. Efron, B., & Tibshirani, R. J. (1993). *An introduction to the bootstrap*. Chapman & Hall. — *intervalos de confianza por bootstrap.*
+
+### Software
+
+32. Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*(85), 2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html — *Random Forest y PCA.*
+33. Paszke, A., Gross, S., Massa, F., Lerer, A., Bradbury, J., Chanan, G., Killeen, T., Lin, Z., Gimelshein, N., Antiga, L., Desmaison, A., Kopf, A., Yang, E., DeVito, Z., Raison, M., Tejani, A., Chilamkurthy, S., Steiner, B., Fang, L., . . . Chintala, S. (2019). PyTorch: An imperative style, high-performance deep learning library. En H. Wallach, H. Larochelle, A. Beygelzimer, F. d'Alché-Buc, E. Fox, & R. Garnett (Eds.), *Advances in Neural Information Processing Systems 32* (pp. 8024–8035). Curran Associates. — *LSTM-FCN.*
+34. QGIS.org. (2026). *QGIS Geographic Information System* (versión 3.44) [Software]. QGIS Association. https://www.qgis.org — *unidades de ladera y variables del DEM.*
+35. Neteler, M., Bowman, M. H., Landa, M., & Metz, M. (2012). GRASS GIS: A multi-purpose open source GIS. *Environmental Modelling & Software, 31*, 124–130. https://doi.org/10.1016/j.envsoft.2011.11.014 — *relleno del DEM y cuencas (`r.fill.dir`, `r.watershed`).*
 
 ### Cómo citar este repositorio
 
