@@ -1,11 +1,25 @@
 cff-version: 1.2.0
 message: "Si usas este repositorio, por favor cítalo con estos datos."
-title: "GeoSense: mapeo de deslizamientos en Sololá y Zacapa con series Landsat 8/9 y topografía"
+title: "Detección de deslizamientos mediante aprendizaje profundo y análisis de exposición territorial en Sololá y Zacapa"
 type: software
 authors:
-  - name: "Equipo GeoSense, Universidad del Valle de Guatemala"
-repository-code: "https://github.com/sergiopalaciossp/GeoSense"
-url: "https://github.com/sergiopalaciossp/GeoSense"
+  - family-names: "García"
+    given-names: "C."
+    affiliation: "Universidad del Valle de Guatemala"
+  - family-names: "Pereira"
+    given-names: "E."
+    affiliation: "Universidad del Valle de Guatemala"
+  - family-names: "Pérez"
+    given-names: "J."
+    affiliation: "Universidad del Valle de Guatemala"
+  - family-names: "Trujillo"
+    given-names: "N."
+    affiliation: "Universidad del Valle de Guatemala"
+  - family-names: "Palacios"
+    given-names: "S."
+    affiliation: "Universidad del Valle de Guatemala"
+repository-code: "https://github.com/sergiopalaciossp/deslizamientos-solola-zacapa"
+url: "https://github.com/sergiopalaciossp/deslizamientos-solola-zacapa"
 license: MIT
 date-released: "2026-11-22"
 keywords:
