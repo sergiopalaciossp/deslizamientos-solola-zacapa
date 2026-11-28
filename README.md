@@ -1,11 +1,19 @@
-# GeoSense · Mapeo de deslizamientos en Sololá y Zacapa con Landsat 8/9 y topografía
+# Detección de deslizamientos mediante aprendizaje profundo y análisis de exposición territorial en Sololá y Zacapa
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sergiopalaciossp/GeoSense/blob/main/notebooks/geosense_colab.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sergiopalaciossp/deslizamientos-solola-zacapa/blob/main/notebooks/geosense_colab.ipynb)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+
+> **¿Llegó desde el código QR del póster?** Puede:
+>
+> - [Recibir los avances del proyecto por correo](https://deslizamientosuvg.substack.com/subscribe)
+> - [Dejar un comentario sobre el proyecto](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio/comments)
+> - [Enviar un mensaje al equipo](mailto:sergio.palaciossp9@gmail.com?subject=Proyecto%20Deslizamientos%20Solol%C3%A1%20y%20Zacapa)
+> - [Leer el boletín](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio)
+> - Consultar el código y los resultados en este repositorio (más abajo)
 
 Réplica adaptada a Guatemala de **Wen & Teo (2025)**: se fusionan series de tiempo de imágenes **Landsat 8 + 9** con variables del **relieve** para identificar, por **unidad de ladera**, dónde se han reportado deslizamientos entre 2022 y 2025. Se compara un **LSTM-FCN** (red neuronal para series de tiempo) con un **Random Forest** como línea base.
 
-Componente SIG del proyecto **GeoSense** (monitoreo de taludes en Guatemala) · Universidad del Valle de Guatemala.
+**Deslizamientos Sololá y Zacapa** · Universidad del Valle de Guatemala · C. García, E. Pereira, J. Pérez, N. Trujillo y S. Palacios.
 
 > **En una línea:** dentro de un mismo departamento los modelos ordenan bien las unidades de ladera (AUC ≈ 0.81); al llevar un modelo de un departamento al otro la señal se debilita (AUC 0.59–0.68) y el área de la unidad, por sí sola, rinde parecido. Es una prueba de concepto con limitaciones claras (ver [Conclusiones](#6-conclusiones)).
 
@@ -148,8 +156,8 @@ Abrir [`notebooks/geosense_colab.ipynb`](notebooks/geosense_colab.ipynb) con el 
 ### En una computadora
 
 ```bash
-git clone https://github.com/sergiopalaciossp/GeoSense.git
-cd GeoSense
+git clone https://github.com/sergiopalaciossp/deslizamientos-solola-zacapa.git
+cd deslizamientos-solola-zacapa
 python -m venv .venv && source .venv/bin/activate      # o: conda env create -f environment.yml
 pip install -r requirements.txt
 
@@ -168,7 +176,7 @@ make test                                                             # pruebas 
 ## 8. Estructura del repositorio
 
 ```
-GeoSense/
+deslizamientos-solola-zacapa/
 ├── geosense_pipeline.py     Script principal: datasets, RF, LSTM-FCN, análisis, tablas y figuras
 ├── datasets_colab/          Tensores listos para el modelo (.npz, 8 × 209 por unidad) y sus metadatos (.json)
 ├── areas_unidades.csv       Área (ha) de las 26,515 unidades de ladera
@@ -189,8 +197,9 @@ GeoSense/
 
 ## 9. Equipo y contacto
 
-**Equipo GeoSense** · Universidad del Valle de Guatemala.
+**Equipo:** C. García, E. Pereira, J. Pérez y N. Trujillo (Ingeniería Civil) y S. Palacios (Ciencias de la Computación y TI) · Universidad del Valle de Guatemala.
 Contacto: Sergio ([@sergiopalaciossp](https://github.com/sergiopalaciossp)) · **sergio.palaciossp9@gmail.com**
+Boletín: [deslizamientosuvg.substack.com](https://deslizamientosuvg.substack.com)
 
 El código QR del póster que apunta a este repositorio está en [`docs/poster/`](docs/poster/).
 
@@ -267,4 +276,4 @@ Formato APA (7.ª ed.). Al final de cada referencia se indica en qué parte del 
 
 ### Cómo citar este repositorio
 
-Equipo GeoSense (2026). *GeoSense: mapeo de deslizamientos en Sololá y Zacapa con series Landsat 8/9 y topografía* [Software]. Universidad del Valle de Guatemala. https://github.com/sergiopalaciossp/GeoSense (también en [`CITATION.cff`](CITATION.cff)).
+García, C., Pereira, E., Pérez, J., Trujillo, N. y Palacios, S. (2026). *Detección de deslizamientos mediante aprendizaje profundo y análisis de exposición territorial en Sololá y Zacapa* [Software]. Universidad del Valle de Guatemala. https://github.com/sergiopalaciossp/deslizamientos-solola-zacapa (también en [`CITATION.cff`](CITATION.cff)).
