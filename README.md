@@ -13,7 +13,7 @@
 
 Réplica adaptada a Guatemala de **Wen & Teo (2025)**: se fusionan series de tiempo de imágenes **Landsat 8 + 9** con variables del **relieve** para identificar, por **unidad de ladera**, dónde se han reportado deslizamientos entre 2022 y 2025. Se compara un **LSTM-FCN** (red neuronal para series de tiempo) con un **Random Forest** como línea base.
 
-**Deslizamientos Sololá y Zacapa** · Universidad del Valle de Guatemala · C. García, E. Pereira, J. Pérez, N. Trujillo y S. Palacios.
+**Deslizamientos Sololá y Zacapa** · Universidad del Valle de Guatemala · C. García, E. Pereira, J. Pérez, S. Palacios y N. Trujillo.
 
 > **En una línea:** dentro de un mismo departamento los modelos ordenan bien las unidades de ladera (AUC ≈ 0.81); al llevar un modelo de un departamento al otro la señal se debilita (AUC 0.59–0.68) y el área de la unidad, por sí sola, rinde parecido. Es una prueba de concepto con limitaciones claras (ver [Conclusiones](#6-conclusiones)).
 
@@ -197,7 +197,7 @@ deslizamientos-solola-zacapa/
 
 ## 9. Equipo y contacto
 
-**Equipo:** C. García, E. Pereira, J. Pérez y N. Trujillo (Ingeniería Civil) y S. Palacios (Ciencias de la Computación y TI) · Universidad del Valle de Guatemala.
+**Equipo:** C. García¹, E. Pereira¹, J. Pérez¹, S. Palacios² y N. Trujillo¹ · Universidad del Valle de Guatemala (¹ Ingeniería Civil, ² Ciencias de la Computación y TI).
 Contacto: Sergio ([@sergiopalaciossp](https://github.com/sergiopalaciossp)) · **sergio.palaciossp9@gmail.com**
 Boletín: [deslizamientosuvg.substack.com](https://deslizamientosuvg.substack.com)
 
@@ -276,4 +276,4 @@ Formato APA (7.ª ed.). Al final de cada referencia se indica en qué parte del 
 
 ### Cómo citar este repositorio
 
-García, C., Pereira, E., Pérez, J., Trujillo, N. y Palacios, S. (2026). *Detección de deslizamientos mediante aprendizaje profundo y análisis de exposición territorial en Sololá y Zacapa* [Software]. Universidad del Valle de Guatemala. https://github.com/sergiopalaciossp/deslizamientos-solola-zacapa (también en [`CITATION.cff`](CITATION.cff)).
+García, C., Pereira, E., Pérez, J., Palacios, S. y Trujillo, N. (2026). *Detección de deslizamientos mediante aprendizaje profundo y análisis de exposición territorial en Sololá y Zacapa* [Software]. Universidad del Valle de Guatemala. https://github.com/sergiopalaciossp/deslizamientos-solola-zacapa (también en [`CITATION.cff`](CITATION.cff)).
