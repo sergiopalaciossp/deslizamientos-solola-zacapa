@@ -7,13 +7,13 @@
 >
 > - [Recibir los avances del proyecto por correo](https://deslizamientosuvg.substack.com/subscribe)
 > - [Dejar un comentario sobre el proyecto](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio/comments)
-> - [Enviar un mensaje al equipo](mailto:sergio.palaciossp9@gmail.com?subject=Proyecto%20Deslizamientos%20Solol%C3%A1%20y%20Zacapa)
+> - [Enviar un mensaje al equipo](mailto:sergio.palaciossp9@gmail.com?subject=Detecci%C3%B3n%20de%20deslizamientos%20mediante%20aprendizaje%20profundo%20y%20an%C3%A1lisis%20de%20exposici%C3%B3n%20territorial%20en%20Solol%C3%A1%20y%20Zacapa)
 > - [Leer el boletín](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio)
 > - Consultar el código y los resultados en este repositorio (más abajo)
 
 Réplica adaptada a Guatemala de **Wen & Teo (2025)**: se fusionan series de tiempo de imágenes **Landsat 8 + 9** con variables del **relieve** para identificar, por **unidad de ladera**, dónde se han reportado deslizamientos entre 2022 y 2025. Se compara un **LSTM-FCN** (red neuronal para series de tiempo) con un **Random Forest** como línea base.
 
-**Deslizamientos Sololá y Zacapa** · Universidad del Valle de Guatemala · C. García, E. Pereira, J. Pérez, S. Palacios y N. Trujillo.
+C. García, E. Pereira, J. Pérez, S. Palacios y N. Trujillo · Universidad del Valle de Guatemala.
 
 > **En una línea:** dentro de un mismo departamento los modelos ordenan bien las unidades de ladera (AUC ≈ 0.81); al llevar un modelo de un departamento al otro la señal se debilita (AUC 0.59–0.68) y el área de la unidad, por sí sola, rinde parecido. Es una prueba de concepto con limitaciones claras (ver [Conclusiones](#6-conclusiones)).
 
