@@ -3,13 +3,15 @@
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sergiopalaciossp/deslizamientos-solola-zacapa/blob/main/notebooks/geosense_colab.ipynb)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 
-> **¿Llegó desde el código QR del póster?** Puede:
+> **¿Llegó desde el código QR del póster?** Gracias por visitarnos. El proyecto ya concluyó; desde aquí puede:
 >
-> - [Recibir los avances del proyecto por correo](https://deslizamientosuvg.substack.com/subscribe)
-> - [Dejar un comentario sobre el proyecto](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio/comments)
+> - [Dejar su correo para recibir novedades del equipo](https://deslizamientosuvg.substack.com/subscribe)
 > - [Enviar un mensaje al equipo](mailto:sergio.palaciossp9@gmail.com?subject=Detecci%C3%B3n%20de%20deslizamientos%20mediante%20aprendizaje%20profundo%20y%20an%C3%A1lisis%20de%20exposici%C3%B3n%20territorial%20en%20Solol%C3%A1%20y%20Zacapa)
-> - [Leer el boletín](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio)
+> - [Dejar un comentario](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio/comments)
+> - [Ver el boletín con el contacto del equipo](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio)
 > - Consultar el código y los resultados en este repositorio (más abajo)
+>
+> Si busca jóvenes para prácticas, empleo o proyectos de investigación, escríbanos: con gusto le ponemos en contacto con cualquiera de los integrantes.
 
 Réplica adaptada a Guatemala de **Wen & Teo (2025)**: se fusionan series de tiempo de imágenes **Landsat 8 + 9** con variables del **relieve** para identificar, por **unidad de ladera**, dónde se han reportado deslizamientos entre 2022 y 2025. Se compara un **LSTM-FCN** (red neuronal para series de tiempo) con un **Random Forest** como línea base.
 
@@ -199,7 +201,9 @@ deslizamientos-solola-zacapa/
 
 **Equipo:** C. García¹, E. Pereira¹, J. Pérez¹, S. Palacios² y N. Trujillo¹ · Universidad del Valle de Guatemala (¹ Ingeniería Civil, ² Ciencias de la Computación y TI).
 Contacto: Sergio ([@sergiopalaciossp](https://github.com/sergiopalaciossp)) · **sergio.palaciossp9@gmail.com**
-Boletín: [deslizamientosuvg.substack.com](https://deslizamientosuvg.substack.com)
+Boletín y contacto del equipo: [deslizamientosuvg.substack.com](https://deslizamientosuvg.substack.com/p/deteccion-de-deslizamientos-desde-el-espacio)
+
+Si busca jóvenes para prácticas, empleo o proyectos de investigación, escríbanos: con gusto le ponemos en contacto con cualquiera de los integrantes.
 
 El código QR del póster que apunta a este repositorio está en [`docs/poster/`](docs/poster/).
 
